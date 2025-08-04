@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Delights Cookie Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CRUMB BYTE</h1>
+        <p class="shop-tagline">Baked with love, one cookie at a time!</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="admin.php">Admin</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <!-- Menu Section -->
+        <section id="menu">
+            <h2>Our Delicious Cookie Selection</h2>
+            
+            <div class="menu">
+                <!-- Chocolate Chip Cookies -->
+            <div class="cookie-card">
+                <img src="chocolate chip.jpg" alt="Chocolate Chip Cookies" class="cookie-image">
+                <div class="cookie-info">
+                    <h3 class="cookie-name">Chocolate Chip Cookies</h3>
+                    <p class="cookie-tagline">Classic comfort in every bite</p>
+                    <p class="cookie-price">RM5.00</p>
+                    <button class="add-to-cart" data-name="Chocolate Chip Cookies" data-price="5.00">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Red Velvet Crinkle Cookies -->
+            <div class="cookie-card">
+                <img src="red velvet.jpg" alt="Red Velvet Crinkle Cookies" class="cookie-image">
+                <div class="cookie-info">
+                    <h3 class="cookie-name">Red Velvet Crinkle Cookies</h3>
+                    <p class="cookie-tagline">Festive and fudgy with a perfect crackle</p>
+                    <p class="cookie-price">RM6.00</p>
+                    <button class="add-to-cart" data-name="Red Velvet Crinkle Cookies" data-price="6.00">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Matcha Green Tea Cookies -->
+            <div class="cookie-card">
+                <img src="matcha green tea.jpg" alt="Matcha Green Tea Cookies" class="cookie-image">
+                <div class="cookie-info">
+                    <h3 class="cookie-name">Matcha Green Tea Cookies</h3>
+                    <p class="cookie-tagline">An earthy, antioxidant-rich treat</p>
+                    <p class="cookie-price">RM6.00</p>
+                    <button class="add-to-cart" data-name="Matcha Green Tea Cookies" data-price="6.00">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Monster Cookies -->
+            <div class="cookie-card">
+                <img src="monster cookies.jpg" alt="Monster Cookies" class="cookie-image">
+                <div class="cookie-info">
+                    <h3 class="cookie-name">Monster Cookies</h3>
+                    <p class="cookie-tagline">Everything but the kitchen sink!</p>
+                    <p class="cookie-price">RM6.00</p>
+                    <button class="add-to-cart" data-name="Monster Cookies" data-price="6.00">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Lotus Biscoff Cookies -->
+            <div class="cookie-card">
+                <img src="lotus biscoff.jpg" alt="Lotus Biscoff Cookies" class="cookie-image">
+                <div class="cookie-info">
+                    <h3 class="cookie-name">Lotus Biscoff Cookies</h3>
+                    <p class="cookie-tagline">Caramelized biscuit perfection</p>
+                    <p class="cookie-price">RM7.00</p>
+                    <button class="add-to-cart" data-name="Lotus Biscoff Cookies" data-price="7.00">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Cookies and Cream -->
+            <div class="cookie-card">
+                <img src="Cookies-and-cream.jpg" alt="Cookies and Cream" class="cookie-image">
+                <div class="cookie-info">
+                    <h3 class="cookie-name">Cookies and Cream</h3>
+                    <p class="cookie-tagline">Double the cookie, double the fun</p>
+                    <p class="cookie-price">RM7.00</p>
+                    <button class="add-to-cart" data-name="Cookies and Cream" data-price="7.00">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- M&M Cookies -->
+            <div class="cookie-card">
+                <img src="m&m.jpg" alt="M&M Cookies" class="cookie-image">
+                <div class="cookie-info">
+                    <h3 class="cookie-name">M&M Cookies</h3>
+                    <p class="cookie-tagline">Colorful candy in every bite</p>
+                    <p class="cookie-price">RM7.00</p>
+                    <button class="add-to-cart" data-name="M&M Cookies" data-price="7.00">Add to Cart</button>
+                </div>
+            </div>
+            
+            <!-- Caramel Choco Chip Cookies -->
+            <div class="cookie-card">
+                <img src="salted-caramel-chocolate-chip.jpg" alt="Caramel Choco Chip Cookies" class="cookie-image">
+                <div class="cookie-info">
+                    <h3 class="cookie-name">Caramel Choco Chip Cookies</h3>
+                    <p class="cookie-tagline">Sweet, salty, and utterly irresistible</p>
+                    <p class="cookie-price">RM8.00</p>
+                    <button class="add-to-cart" data-name="Caramel Choco Chip Cookies" data-price="8.00">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+            </div>
+            
+            <div class="cart-section">
+                <div class="cart-header">
+                    <h2>Your Cookie Cart</h2>
+                </div>
+                
+                <div class="cart-items" id="cart-items">
+                    <p class="empty-cart-message">Your cart is empty. Add some delicious cookies!</p>
+                </div>
+                
+                <div class="cart-total" id="cart-total">
+                    Total: RM0.00
+                </div>
+                
+                <button class="checkout-btn" id="checkout-btn">Place Order</button>
+            </div>
+        </section>
+        
+        <!-- About Us Section -->
+        <section id="about">
+            <h2>About Crumb Byte</h2>
+            <div class="about-content">
+                <p>Welcome to Crumb Byte, where we bake happiness into every cookie! Founded in 2023, our mission is to bring joy to your life through delicious, handcrafted cookies made with the finest ingredients.</p>
+                <p>Our bakers pour love into every batch, ensuring each cookie is perfect. From classic chocolate chip to innovative flavors, we're constantly experimenting to bring you new taste experiences.</p>
+                <p>We source our ingredients locally whenever possible and never use artificial preservatives. Every cookie tells a story - we hope you'll be part of ours!</p>
+            </div>
+        </section>
+        
+        <!-- Reviews Section -->
+        <section id="reviews">
+            <h2>Customer Reviews</h2>
+            <div class="reviews-container" id="reviews-container">
+                <!-- Reviews will be loaded dynamically from the database -->
+            </div>
+            
+            <h3>Leave a Review</h3>
+            <form id="review-form" class="contact-form">
+                <div class="form-group">
+                    <label for="review-name">Your Name</label>
+                    <input type="text" id="review-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="review-email">Your Email</label>
+                    <input type="email" id="review-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="review-text">Your Review</label>
+                    <textarea id="review-text" name="review" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Review</button>
+            </form>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
